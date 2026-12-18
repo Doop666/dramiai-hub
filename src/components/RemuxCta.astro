@@ -1,0 +1,24 @@
+---
+// 统一承接入口：全站只维护这一处链接和文案。
+const REMUX_URL =
+  "https://drami.ai/?utm_source=blog&utm_medium=referral&utm_campaign=dramiai_main";
+---
+
+<aside
+  class="border-border bg-muted/40 my-8 rounded-xl border px-5 py-4"
+  aria-label="remux 介绍"
+>
+  <p class="text-foreground m-0 text-base leading-relaxed">
+    还没有可用的 API Key？教程里用的
+    <a
+      href={REMUX_URL}
+      target="_blank"
+      rel="noopener"
+      class="text-accent font-semibold underline decoration-dashed underline-offset-4"
+    >
+      remux（drami.ai）</a
+    >
+    ，国产模型 API，OpenAI / Anthropic 两种协议都兼容，注册后把 Base URL 和 Key
+    填进工具就能用。这是我们自己的服务，先看清楚再决定要不要试。
+  </p>
+</aside>
