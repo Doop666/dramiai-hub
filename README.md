@@ -1,4 +1,4 @@
-# dramiai 主站
+# dramiai · AI API 避坑与省钱
 
 AI 编程避坑与省钱：https://dramiai.xyz/
 
