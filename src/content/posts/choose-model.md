@@ -34,4 +34,4 @@ description: "模型不是越贵越好。日常编程、疑难推理、关键决
 
 默认第一档，卡住升第二档，拍板前第三档复核一遍。多数人的账单大头是日常量，便宜档跑量、贵档只用在刀刃上，总成本能压到全程旗舰的零头。
 
-价格会变，选之前先按《[模型价格怎么比](/posts/model-pricing/)》的方法看三档价，再看最新标价；日常用量想再压一压，看《[token 怎么省](/posts/save-tokens/)》。报错排查可以看[小派站的报错自查](https://xiaopai.dpdns.org/)，接入教程在 [remux 接入指南](https://remux.ccwu.cc/)。
+价格会变，选之前先按《[模型价格怎么比](/posts/model-pricing/)》的方法看三档价，再看最新标价；日常用量想再压一压，看《[token 怎么省](/posts/save-tokens/)》。报错排查看 [401 排查](/posts/error-401-key-check/)和 [429 排查](/posts/error-429-rate-or-balance/)，接入步骤看 [Pi 接入指南](/posts/pi-connect-guide/)。

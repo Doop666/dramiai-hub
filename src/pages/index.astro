@@ -34,16 +34,16 @@ const homePath = getRelativeLocaleUrl(locale, "");
     class="app-layout my-1"
   >
     <section id="hero" class="border-border border-b pt-10 pb-10">
-      <p class="text-accent text-sm font-semibold tracking-wide">避坑 · 省钱 · 模型选择</p>
-      <h1 class="mt-2 text-4xl font-bold sm:text-5xl">dramiai · 避坑与省钱
+      <p class="text-accent text-sm font-semibold tracking-wide">报错自查 · 接入指南 · 英文文档 · 避坑省钱</p>
+      <h1 class="mt-2 text-4xl font-bold sm:text-5xl">dramiai · 报错、接入与省钱
         <a target="_blank" href={`${import.meta.env.BASE_URL.replace(/\/?$/, "/")}rss.xml`} class="ms-2 inline-block align-middle" aria-label="RSS" title="RSS">
           <IconRss width={20} height={20} class="stroke-accent scale-125 stroke-3 rtl:-rotate-90" />
           <span class="sr-only">RSS</span>
         </a>
       </h1>
-      <p class="mt-4 max-w-2xl text-lg leading-relaxed">AI 编程的钱花在哪、坑在哪，摆出来算清楚。模型怎么选、中转站怎么挑、token 怎么省。</p>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed">AI 编程卡在哪、钱花在哪，摆出来说清楚。报错自查、接入指南、英文文档、避坑省钱，四个栏目都在这里。</p>
       <ul class="mt-5 flex flex-wrap gap-2" aria-label="专题">
-        {[["中转站怎么选","posts/choose-relay"],["模型价格怎么比","posts/model-pricing"],["token 省钱法","posts/save-tokens"]].map(([label,href])=>(
+        {[["报错自查","posts/error-401-key-check"],["接入指南","posts/pi-connect-guide"],["英文文档","posts/en-reading-errors"],["避坑省钱","posts/choose-relay"]].map(([label,href])=>(
           <li><a href={getRelativeLocaleUrl(locale,href)} class="border-accent bg-muted/50 text-accent hover:bg-accent hover:text-accent-foreground inline-block rounded-full border px-3 py-1 text-sm font-semibold transition-colors">{label} →</a></li>
         ))}
       </ul>
