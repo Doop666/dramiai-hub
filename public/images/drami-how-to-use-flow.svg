@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<rect width="1200" height="420" fill="#eef5ef"/>
+<text x="60" y="80" font-family="sans-serif" font-size="44" font-weight="bold" fill="#123026">drami 使用方法</text>
+<g font-family="sans-serif" font-size="30" fill="#123026">
+<rect x="60" y="150" width="220" height="130" rx="18" fill="#ffffff" stroke="#108c69" stroke-width="3"/>
+<text x="95" y="205">1 注册账号</text><text x="95" y="250" font-size="24" fill="#557">送 $1 体验</text>
+<rect x="350" y="150" width="220" height="130" rx="18" fill="#ffffff" stroke="#108c69" stroke-width="3"/>
+<text x="385" y="205">2 拿 Key</text><text x="385" y="250" font-size="24" fill="#557">控制台创建</text>
+<rect x="640" y="150" width="220" height="130" rx="18" fill="#ffffff" stroke="#108c69" stroke-width="3"/>
+<text x="675" y="205">3 填地址</text><text x="675" y="250" font-size="24" fill="#557">Base URL</text>
+<rect x="930" y="150" width="220" height="130" rx="18" fill="#ffffff" stroke="#108c69" stroke-width="3"/>
+<text x="965" y="205">4 选模型</text><text x="965" y="250" font-size="24" fill="#557">curl 验证</text>
+</g>
+<g stroke="#108c69" stroke-width="5" fill="none"><path d="M285 215h55"/><path d="M575 215h55"/><path d="M865 215h55"/></g>
+<text x="60" y="360" font-family="sans-serif" font-size="26" fill="#557">OpenAI 兼容 https://api.drami.ai/v1 · Anthropic 兼容 https://api.drami.ai</text>
+</svg>

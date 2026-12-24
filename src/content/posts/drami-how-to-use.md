@@ -13,6 +13,8 @@ description: "drami（remux）从注册到第一次成功调用的完整步骤�
 
 说明在前：remux（drami.ai）是我们自己的服务，这篇是自家产品的使用说明，步骤对任何同类中转站也大同小异。
 
+![drami 使用方法流程图：注册、拿 Key、填 Base URL、选模型验证](/images/drami-how-to-use-flow.svg)
+
 ## 第一步：注册并拿 Key
 
 在 drami.ai 注册账号，注册送 $1 体验额度，不用绑卡就能先试。登录后进控制台，找到 API Key 管理，创建一个 Key 并复制保存。Key 只在创建时完整显示一次，丢了就重新建一把，不要把 Key 发到群里或贴到公开页面——谁拿到它，谁就能花你的余额。
